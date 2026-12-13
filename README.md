@@ -55,6 +55,7 @@ ai 음악 제작해보기( OST 같은 음악 제작이 목적, 음절개수나 �
 <details>
 <summary>구간별 가사 파악 예시</summary>
 
+~~~txt
 요즘 자주 듣는 노래로 골라봤다.
 
 RESCENE - Pretty Girl
@@ -116,12 +117,14 @@ RESCENE - Pretty Girl
 [ALL] 02:56.02 - 03:12.95 If you wanna pretty every wanna pretty 안된다는 맘은 no no no no If you wanna pretty every wanna pretty 어디서나 당당하게 걷기
 
 [ALL] 03:12.95 - 곡 종료 Yeah yeah yeah yeah Yeah yeah yeah yeah yeah
-
+~~~
 </details>
 
 
 <details>
 <summary>구간별 가사 변환 예시</summary>
+
+~~~txt
 RESCENE - Pretty Girl
 BPM: 134
 TIME SIGNATURE: 4/4
@@ -265,6 +268,7 @@ TIME SIGNATURE: 4/4
 [ALL] 03:12.95 - 곡 종료
 조건 : 총 영어 음절수 9개
 [영어 / 감탄사 반복 / 도입부와 동일한 패턴 / 아웃트로 / 반복형 엔딩]
+~~~
 </details>
 
 

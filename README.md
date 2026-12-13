@@ -270,6 +270,8 @@ TIME SIGNATURE: 4/4
 
 <details>
 <summary>주요 키워드</summary>
+
+~~~txt
 구분	주요 키워드
 감탄사	Yeah
 숫자 나열	One, Two, Three
@@ -288,6 +290,123 @@ TIME SIGNATURE: 4/4
 결과 및 결론형	모든 게 완벽하죠
 메시지 변형	누구라도 될 수 있죠
 반복형 엔딩	Yeah
+~~~
+
 </details>
 
+<details>
+<summary>뭔가 잘못된 1차 결과물</summary>
 
+~~~txt
+[INTRO]
+
+[ALL] 00:03.09 - 00:08.10
+Yeah, Yeah, Yeah, Yeah
+
+[ALL] 00:08.10 - 00:13.01
+Yeah, Yeah, Yeah, Yeah, Yeah
+
+[리브] 00:13.01 - 00:14.77
+One, Two, Three, Yeah
+
+[VERSE 1]
+
+[ALL] 00:14.77 - 00:18.38
+If you wanna pretty, Every wanna pretty
+
+[원이] 00:18.38 - 00:20.08
+안된다는 맘은
+
+[ALL] 00:20.08 - 00:21.91
+No, No, No, No
+
+[ALL] 00:21.91 - 00:25.54
+If you wanna pretty, Every wanna pretty
+
+[메이] 00:25.54 - 00:36.20
+어디서나 당당하게 걸어가
+
+[VERSE 2]
+
+[제나] 00:36.20 - 00:43.27
+나와 꼭 맞는 옷을 입고 나다운 말투에 센스 있는 포즈까지 완벽하게 더 빛나요
+
+[미나미] 00:43.27 - 00:50.54
+생활 상식 익혀가고 시사 상식 넓혀가며 매일 노력하는 내가 될래요
+
+[CHORUS 1]
+
+[리브] 00:50.54 - 00:58.66
+Pretty Girl, Pretty Girl, Yeah, 오늘도 매일 늘 더 빛나요
+
+[제나] 00:58.66 - 01:04.94
+Beautiful Girl, Beautiful Girl, Beautiful Girl, 나
+
+[미나미] 01:04.94 - 01:21.93
+Pretty Girl, Pretty Girl, Pretty Girl, Pretty Girl, Pretty Girl, Yeah, Yeah, 그냥 되진 않는 거죠 매일 더 빛나요
+
+[POST-CHORUS]
+
+[ALL] 01:21.93 - 01:30.02
+Yeah, Yeah, If you wanna pretty, Every wanna pretty
+
+[VERSE 1 REPEAT]
+
+[원이] 01:30.02 - 01:31.74
+안된다는 맘은
+
+[ALL] 01:31.74 - 01:33.58
+No, No, No, No
+
+[ALL] 01:33.58 - 01:37.13
+If you wanna pretty, Every wanna pretty
+
+[메이] 01:37.13 - 01:44.27
+어디서나 당당하게 걸어가
+
+[CHORUS 2]
+
+[미나미] 01:44.27 - 01:52.39
+Pretty Girl, Pretty Girl, Yeah, 오늘도 매일 늘 더 빛나요
+
+[제나] 01:52.39 - 01:58.68
+Beautiful Girl, Beautiful Girl, Beautiful Girl, 나
+
+[리브] 01:58.68 - 02:13.03
+Pretty Girl, Pretty Girl, Pretty Girl, Pretty Girl, Pretty Girl, Yeah, Yeah, 그냥 되진 않는 거죠 매일 더 빛나요
+
+[BRIDGE]
+
+[원이] 02:13.03 - 02:14.55
+마음은 예쁘게
+
+[메이] 02:14.55 - 02:16.31
+표정은 산뜻하게
+
+[제나] 02:16.31 - 02:19.93
+하루를 시작하면서 오늘을 힘차게 열어봐
+
+[리브] 02:19.93 - 02:23.53
+두 눈 깜박이며 살짝 웃으며 미소 지으면
+
+[미나미] 02:23.53 - 02:27.27
+모든 게 정말로 완벽하죠
+
+[CHORUS 3 - VARIATION]
+
+[미나미] 02:27.27 - 02:41.69
+Pretty Girl, Pretty Girl, Pretty Girl, Pretty Girl, Pretty Girl, Yeah, Yeah, Yeah, Yeah, 누구라도 될 수 있죠 너도 빛나
+
+[메이] 02:41.69 - 02:56.02
+Beautiful Girl, Beautiful Girl, Beautiful Girl, Yeah, 그냥 되진 않는 거죠 매일 노력해
+
+[FINAL CHORUS]
+
+[ALL] 02:56.02 - 03:12.95
+Yeah, Yeah, Yeah, Yeah, If you wanna pretty, Every wanna pretty, No, No, No, No, Pretty Girl, Pretty Girl, Yeah, Yeah, 어디서나 당당하게 걸어가 오늘도 늘 빛나
+
+[ALL] 03:12.95 - 곡 종료
+Yeah, Yeah, Yeah, Yeah, Yeah, Yeah, Yeah, Yeah, Yeah
+~~~
+
+</details>
